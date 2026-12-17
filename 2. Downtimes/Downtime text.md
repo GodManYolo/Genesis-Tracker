@@ -154,9 +154,11 @@ Si tanto Jován como Lieve muestran tal entusiasmo por algo ha de ser meritorio.
 Ese reclutamiento... no pretendo ser participe de una guerra la cual enfrenta a un país y nombres que no conozco con la gente que está usando de mano gratuita a mi gente. Espero que no le moleste mucho a Estara, pero no quiero entrar en el juego de dos entidades superiores donde solo pierden sus súbditos.
 ## [[Downtime Meteoros 17D.M.| Invierno 17 DM.]]
 
- Quien mucho abarca poco aprieta, o eso decía mi padre al golpear los metales, pero relegarme a una sola materia es rendirme sin siquiera haberlo intentado. **DOS**, el numero mágico que voy a usar esta estación. **Dos** materias, **dos** tareas a realizar y **dos** mujeres que hay en mi grupo. 
+Quien mucho abarca poco aprieta, o eso decía mi padre al golpear los metales, pero relegarme a una sola materia es rendirme sin siquiera haberlo intentado. **DOS**, el numero mágico que voy a usar esta estación. **Dos** materias, **dos** tareas a realizar y **dos** mujeres que hay en mi grupo. 
 
-El primer **dos** me va a doler pero, no lo voy a escoger yo. La tarea de selección va a recaer sobre Lieve, la cual debe escoge las **dos** materias en las que tengo más posibilidades de aprobar. Ya estoy dentro y dentro debo seguir para adentrarme en lo mas profundo del Liceo.
+- El primer **dos** me va a doler pero, no lo voy a escoger yo. La tarea de selección va a recaer sobre Lieve, la cual debe escoge las **dos** materias en las que tengo más posibilidades de aprobar. Ya estoy dentro y dentro debo seguir para adentrarme en lo mas profundo del Liceo.
 
-El segundo **dos** son mi promesa de entrenamiendo con Cieloblanco y conocer las intenciones de Estara. Cieloblanco sabe lo que hace y toda ayuda para salir luego del Liceo e
+- El segundo **dos** son mi promesa de entrenamiendo con Cieloblanco y conocer las intenciones de Estara. Cieloblanco sabe lo que hace y toda ayuda para salir luego del Liceo debo de aprovecharla. Que piense que me tomo todo como un juego es casi hasta ventajoso para enmascarar mis verdaderos motivos. Sin embargo Estara me tiene intrigado y su mascara me ha impedido ver mi más potencial aliada aquí dentro, no ha de volver a pasar o Gabriel se reiría de mi. 
+
+- Y el tercer **dos**... como huele Lieve en comparación con Estara?
  
