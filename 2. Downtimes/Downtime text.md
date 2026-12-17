@@ -152,5 +152,11 @@ He llegado. No esperaba que fuera a través de Jordán, pero **he llegado**. Y s
 Si tanto Jován como Lieve muestran tal entusiasmo por algo ha de ser meritorio. Además, hace bastante que no practico con la forja... Y los recien llegados son el último aliciente que necesitaba, si es que Lieve no fuese ya motivo imperioso de continuar. Y realmente soy el único idiota con una espada? Primera vez que me daba cuenta de manera activa. La espada era casi como una extension mia la cual daba por uniforme... Vamos a no olvidar lo aprendido con ella, de modo que la propuesta del Genio Cieloblanco es aceptada. Y es más, para hacerlo más interesante y con mayor peso, voy a proponerle retos y castigos al perdedor por parte del ganador. (Nada de intercambio de posesiones o del estilo, más bien tener que dar una vuelta al Liceo con un calcetin de sombrero)
 
 Ese reclutamiento... no pretendo ser participe de una guerra la cual enfrenta a un país y nombres que no conozco con la gente que está usando de mano gratuita a mi gente. Espero que no le moleste mucho a Estara, pero no quiero entrar en el juego de dos entidades superiores donde solo pierden sus súbditos.
+## [[Downtime Meteoros 17D.M.| Invierno 17 DM.]]
 
+ Quien mucho abarca poco aprieta, o eso decía mi padre al golpear los metales, pero relegarme a una sola materia es rendirme sin siquiera haberlo intentado. **DOS**, el numero mágico que voy a usar esta estación. **Dos** materias, **dos** tareas a realizar y **dos** mujeres que hay en mi grupo. 
+
+El primer **dos** me va a doler pero, no lo voy a escoger yo. La tarea de selección va a recaer sobre Lieve, la cual debe escoge las **dos** materias en las que tengo más posibilidades de aprobar. Ya estoy dentro y dentro debo seguir para adentrarme en lo mas profundo del Liceo.
+
+El segundo **dos** son mi promesa de entrenamiendo con Cieloblanco y conocer las intenciones de Estara. Cieloblanco sabe lo que hace y toda ayuda para salir luego del Liceo e
  
