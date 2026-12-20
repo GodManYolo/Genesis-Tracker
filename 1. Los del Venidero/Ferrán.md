@@ -23,10 +23,12 @@ Ferrán, nacido en el año 2 DM, pertenece a la familia de los [[Artesanos]]. Es
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------- |
 | Combate<br>- Pelea R.II<br>- Dureza R.IV *[T]*<br><br>Salud<br>- Inmunidad R.I<br>- Resistencia R.0<br><br>Atleticismo<br>- Fuerza R.0<br>- Velocidad R.I<br>- Acrobacias R.0<br>- Monta R.I | Combate<br>- Tiro R.0<br>- Esquiva R.I<br><br>Sentidos<br>- Percepción R.I<br>- Investigación R.II<br>- Orientación R.I<br><br>Sagacidad<br>- Reflejos R.II<br>- Intuición R.IV<br>- Sigilo R.0<br>- Supervivencia R.0 | Conversación<br>- Perspicacia R.III<br>- Empatía R.III<br>- Influencia R.II<br>- Actuación R.II<br>- Calma R.I<br><br>Presencia<br>- Etiqueta R.II<br>- Aspecto R.I<br><br>Interpretación<br>- Espectáculo R.0 | Combate<br>- Esgrima R.III<br>- Hachas R.0<br>- Mazas R.0<br>- Lanzas R.0<br><br>- Arcos R.0<br>- A. de Mano R.0<br>- A. de Hombro R.0<br>- Proyección R.I<br><br>- Desarmado R.II<br><br>Erudición<br>- Medicina R.0<br>- Esoterismo R.I<br>- Animantismo R.0<br>- Legislismo R.0<br>- Ficticismo R.0<br><br>Competencia<br>- Soldadesca R.0<br>- Alquimia R.II<br>- Cocina R.V *[T]*<br>- Forja R.III<br>- Saber R.II<br>- Artesanía R.0 |             |
 ### Dotes 
-###### Esgrima - Golpe de Pomo
-###### Saber Materias
-**Lista de materias:**
-- Economia
+###### Esgrima - Golpe de Pomo (Esgrima II, Pelea I, Agilidad I)
+*Acción (1 Aguante + acción de Atacar)*
+Atizas a tu oponente con el pomo de tu arma, intentando aprovechar su aparente debilidad, quien se defenderá con una tirada de Dureza. Recibirá un negativo a toda acción por aturdimiento igual a la diferencia entre ambas tiradas hasta el comienzo de la siguiente ronda.
+###### Saber - Materias (Saber I)
+*Conocimiento*
+Economia, Ley, Magia Antigua
 
 ---
 ### LOG
