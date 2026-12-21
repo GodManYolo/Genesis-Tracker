@@ -162,6 +162,12 @@ Quien mucho abarca poco aprieta, o eso decía mi padre al golpear los metales, p
 
 - Y el tercer **dos**... como huele Lieve en comparación con Estara?
 ## [[Downtime Meteoros 18D.M.| Primavera 18]]
-Recuerdo bien mi viaje hasta ahora, la primera parada fué en Mazorrial, de ahí nos dirigiamos a Ytavira pero tomamos un desvio. Visitamos de Ciudad de Celo y atravesamos los Montes Ocaso para llegar a esta ciudad. La idea es sencilla, **volver por donde vinimos.** Ahora bien, como centellas hago yo que esto salga bien? Y le tenia yo miedo a como se llevaban Lieve y Estara a principios del año pasado, si que soy . Seré capaz de hacerme con Jordan al salir? Puedo usarlo como escusa si somos silenciosos? 
+Recuerdo bien mi viaje hasta ahora, la primera parada fué en Mazorrial, de ahí nos dirigiamos a Ytavira pero tomamos un desvio. Visitamos Ciudad de Celo y atravesamos los Montes Ocaso para llegar a esta ciudad. La idea es sencilla, **volver por donde vinimos.** Ahora bien, como centellas hago yo que esto salga bien? Y le tenia yo miedo a como se llevaban Lieve y Estara a principios del año pasado. Seré capaz de hacerme siquiera con Jordan al salir? Puedo usarlo como escusa si somos silenciosos? 
 
-En caso de salir tambien debo de hacerme con provisiones para atravesar los Montes Ocaso
+En caso de salir tambien debo de hacerme con provisiones para atravesar los Montes Ocaso y espero que la nieve haya desaparecido para cuando estemos llegando. Deberiamos tratar de forzar marcha hasta Ciudad de Celo y ya volver a plantear suministros y ruta con calma. Calma... 
+
+Samara perdió los estribos cuando la encontré, va a volver a pasar. Si no queda de otra tendré que noquearla hasta las afueras de la ciudad pero después de eso tendré que encontrar una manera de hacerla volver a ser quien era.
+
+Aish Estara, como necesitaría una mano con todo lo que se me viene en el viaje de vuelta. 
+
+Vale, repasemos plan. Salir de aqui vivos, con Jordan si se puede, suministros y dirección Montes Ocaso... Creo que esa es la señal.
