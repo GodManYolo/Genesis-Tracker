@@ -161,4 +161,5 @@ Quien mucho abarca poco aprieta, o eso decía mi padre al golpear los metales, p
 - El segundo **dos** son mi promesa de entrenamiendo con Cieloblanco y conocer las intenciones de Estara. Cieloblanco sabe lo que hace y toda ayuda para salir luego del Liceo debo de aprovecharla. Que piense que me tomo todo como un juego es casi hasta ventajoso para enmascarar mis verdaderos motivos. Sin embargo Estara me tiene intrigado y su mascara me ha impedido ver mi más potencial aliada aquí dentro, no ha de volver a pasar o Gabriel se reiría de mi. 
 
 - Y el tercer **dos**... como huele Lieve en comparación con Estara?
- 
+## [[Downtime Meteoros 18D.M.| Primavera 18]]
+Recuerdo bien mi viaje hasta ahora, la primera parada fué en Mazorrial, de ahí nos dirigiamos a Ytavira pero tomamos un desvio. Visitamos de Ciudad de Celo y atravesamos los Montes Ocaso para llegar a esta ciudad. La idea es sencilla, **volver por donde vinimos.**
