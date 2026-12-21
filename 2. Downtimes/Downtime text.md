@@ -162,4 +162,6 @@ Quien mucho abarca poco aprieta, o eso decía mi padre al golpear los metales, p
 
 - Y el tercer **dos**... como huele Lieve en comparación con Estara?
 ## [[Downtime Meteoros 18D.M.| Primavera 18]]
-Recuerdo bien mi viaje hasta ahora, la primera parada fué en Mazorrial, de ahí nos dirigiamos a Ytavira pero tomamos un desvio. Visitamos de Ciudad de Celo y atravesamos los Montes Ocaso para llegar a esta ciudad. La idea es sencilla, **volver por donde vinimos.**
+Recuerdo bien mi viaje hasta ahora, la primera parada fué en Mazorrial, de ahí nos dirigiamos a Ytavira pero tomamos un desvio. Visitamos de Ciudad de Celo y atravesamos los Montes Ocaso para llegar a esta ciudad. La idea es sencilla, **volver por donde vinimos.** Ahora bien, como centellas hago yo que esto salga bien? Y le tenia yo miedo a como se llevaban Lieve y Estara a principios del año pasado, si que soy . Seré capaz de hacerme con Jordan al salir? Puedo usarlo como escusa si somos silenciosos? 
+
+En caso de salir tambien debo de hacerme con provisiones para atravesar los Montes Ocaso
