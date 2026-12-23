@@ -178,5 +178,8 @@ Primero Ley, ahora resulta que por azares de la vida también puedo usar Ficció
 
 Pero Samara... No se porqué me cuesta tanto hablar con ella. Debería proponerle venir conmigo a Aguasrapidas junto con los dos pequeños, aunque creo que ya lo sabe. Pero que lo escuche de mi boca y yo su respuesta de la suya me parece lo más apropiado. También debería incluirla y mantenerla a mi lado al tratar de conseguir dinero, ya sea aprovechando su magia genérica ofensiva o yo enseñándole a ser mi ayudante de cocina, pues es la mejor manera que se me ocurre para conseguir dinero. 
 
-En cuanto al rumbo prefiero preguntarles tanto a mis tres compañeros de viaje como a las gentes de los pueblos cercanos de nucleos de poblacion de la cual ya tengan relaciones en el camino a Ytavira. Espero que Ameya e Iara se acuerden de mí.
+En cuanto al rumbo prefiero preguntarles tanto a mis tres compañeros de viaje como a las gentes de los pueblos cercanos de núcleos de población de la cual ya tengan relaciones en el camino a Ytavira. Espero que Ameya e Iara se acuerden de mí.
 ## [[Downtime 18D.M. Meteoros| Otoño 18]]
+Pero que es lo que siento yo por Samara? Como es posible que una simple carta se haya hecho con tanto control sobre mi mente? Que habría hecho mi Madre? Mi madre... Siempre ando contando historias de mis batallitas contra los hombres con alas, los lobos o lo sucedido en este viaje. Hoy toca contar historias de mi madre. Si no puedo mirar a Samara a los ojos, no la miraré. Simplemente me sentaré a su lado y le hablaré de ella. 
+
+Tras eso le diré sin dar muchos detalles que la carta que llevo conmigo habla de un antiguo yo y de la posibilidad de abandonarlo por tener una familia o de entrar de lleno a una nueva aventura. No se que hacer, aunque a este punto ya es habitual. Me gustaría poder hacer las dos al mismo tiempo. Partir mi ser en dos y 
