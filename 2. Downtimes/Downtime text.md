@@ -179,4 +179,4 @@ Primero Ley, ahora resulta que por azares de la vida también puedo usar Ficció
 Pero Samara... No se porqué me cuesta tanto hablar con ella. Debería proponerle venir conmigo a Aguasrapidas junto con los dos pequeños, aunque creo que ya lo sabe. Pero que lo escuche de mi boca y yo su respuesta de la suya me parece lo más apropiado. También debería incluirla y mantenerla a mi lado al tratar de conseguir dinero, ya sea aprovechando su magia genérica ofensiva o yo enseñándole a ser mi ayudante de cocina, pues es la mejor manera que se me ocurre para conseguir dinero. 
 
 En cuanto al rumbo prefiero preguntarles tanto a mis tres compañeros de viaje como a las gentes de los pueblos cercanos de nucleos de poblacion de la cual ya tengan relaciones en el camino a Ytavira. Espero que Ameya e Iara se acuerden de mí.
-
+## [[Downtime 18D.M. Meteoros| Otoño 18]]
