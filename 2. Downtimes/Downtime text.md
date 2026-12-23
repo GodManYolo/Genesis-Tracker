@@ -184,3 +184,5 @@ Pero que es lo que siento yo por Samara? Como es posible que una simple carta se
 
 Tras eso le diré sin dar muchos detalles que la carta que llevo conmigo habla de un antiguo yo y de la posibilidad de abandonarlo por tener una familia o de entrar de lleno a una nueva aventura. No se que hacer, aunque a este punto ya es habitual. Me gustaría poder hacer las dos al mismo tiempo. Partir mi ser en dos y que uno le dijera a Samara esa sensación de añoranza en concreto a ella mientras buscaba a los meteoro y otra que cogiera la espada de aquella cueva cuando era niño y empuñarla apuntando al cielo sin mirar atrás. "No seréis de Aguasrápidas, pero sois mi familia, mi oferta ya está hecha pese a que no quisieras oírla. No te obligaré a quedarte conmigo, marchar o encontrar otra residencia en Aguasrápidas, pero no me quedaré sin ofrecértela."
 
+Fuera de eso toca relajarse, cocinar, comer y dormir. Ya al llegar a Aguasrápidas pensaré en el dinero.
+
