@@ -70,7 +70,7 @@ Pero el largo del día lo principal son sus tareas. Llevar los fogones, experime
 - Otoño se presenta nuevamente vacía. O eso pensaba hasta la tormenta. Hablaría con Gabriel para entrar dentro de la hacienda afectada. Algo huele a chamuscado y no es la madera quemada de la ruina. 
 - A la llegada del invierno toca ultimar el tema de su marcha. No mencionaron cuando volverían el próximo año, pero tendría que estar preparado para marchar. Y un hombre preparado no le teme a la lluvia.
 
-## [[Downtime Meteoros 15D.M.|Primavera 15 DM.]]
+## [[Downtime 15D.M. Meteoros|Primavera 15 DM.]]
 Ver el cielo estrellados por las noches es algo nuevo, algo radiante de poder para la mente de un joven con ansias de ver mundo. Y que mejor que contar con un gran sequito de gente para disfrutar del viaje. Así es, aquí comienza mi primer viaje. Ya sea hacia un pueblo en las montañas, una granja en mitad del camino o una gran ciudad amurallada; todos los lugares me muestran la sonrisa de mi difunto padre. Él ya no lo sabrá, pero esa conversación caló hasta lo mas profundo de los deseos de su hijo.
 
 Por las noches hablaría de mis quehaceres en el venidero y en Aguasrápidas, pero evitaría hablar de los sucedido aquella noche. Solo diría que perdí a mis padre y que hui con mis amigos, pero hasta ahí. No quiero que se me tenga pena en mi nueva casa. Preguntaría por sus viajes, que ciudades han visitado, que lares han acampado y que cielos han visto distintos al de esa noche. Las historias del hogar de los Meteoros también serían gratamente recibidas, en especial aquellas que no tengan que ver con el clima... ya las he escuchado varias veces. Festividades, competiciones o juegos típicos de los niños, cualquier tema es un mundo que quiero conocer. 
@@ -81,7 +81,7 @@ Pero el resto del día sería otra cosa. Y sin duda hay demasiadas cosas nuevas 
 
 A la llegada a Mazorrial trataría de hablar con Zacarías para encontrar restaurantes, panaderías, bares o similares en los que poder trabajar por las mañanas. Si nuestra estancia es longeva incluso trataría de ir rotando por otros lugares para aprender de ellos. Este viaje es para conocer, experimentar y probar cosas nuevas. Al punto que me llevaría a hablar con el líder de los Piratas para ofrecerle un plato digno de Aguasrápidas para conocer su historia y su origen. (lugar de proveniencia, no como se convirtió en pirata) Claro esta que se detectar cuando alguien no es bienvenido y mucho mas respecto a lugares peligrosos de una ciudad. Si esto me pondría en peligro a mi o a los Meteoros, me olvidaría completamente de ello.
 
-## [[Downtime Meteoros 15D.M.|Verano 15 DM.]]
+## [[Downtime 15D.M. Meteoros|Verano 15 DM.]]
 Parece a primera vista una decisión difícil. O eso tendría que ser. Ciertamente Ameya e Iara fueron unas grandes compañeras de cocina. Pero ahí se haya la cuestión. Ya descubrí esos sabores, esos platos típicos de Ytavira, mientras que el otro camino propone adentrarse en una aventura en toda regla. Mi voto va dirigido a atravesar el Paso de las Aguas. 
 
 Durante el camino seguiría con mis tareas en cocina y aceptaría la propuesta de aprender a blandir el arma. La siento cómoda pese a no haber practicado nunca esgrima. Quizá hace unos cuantos años hubiera disfruta aprender con Fabio, pero marchó rápido a las minas y desde entonces no tuvo tanto tiempo para los dos. 
@@ -89,43 +89,43 @@ Durante el camino seguiría con mis tareas en cocina y aceptaría la propuesta d
 Siendo ya el segundo viaje que hago, preguntaría a Calisto y Pascuala respecto al cuidado de animales. Se el cuidado básico de Jordán, pero no se montar en él ni como motivarle de manera decente.
 
 Cuando nos asentemos en el nuevo lugar, trataría de hablar con la gente de más allá de la estepa. No se si es un pueblo, un campamento provisional o una ciudad entera, pero son gente de lejos, y seguramente estén dispuestos a intercambiar alimentos. Y quien sabe, quizá algún plan propuesto por el grupo pueda interesarme.
-## [[Downtime Meteoros 15D.M.|Otoño15 DM.]]
+## [[Downtime 15D.M. Meteoros|Otoño15 DM.]]
 Ahora que Gervasio y sus hijos se han quedado en la ultima parada he pasado a ser no solo el cocinero de los Centella, sino también su herrero. Hacia mucho que no le daba al hierro pero estoy seguro que un poco de ejercicio con el martillo no vendrá mal para recuperar la soltura. Si hubiera tenido la fragua de mi padre hubiera sido un buen lugar en el que descubrir mi pecho al aire y sentir la chispas tocar la piel. Bueno, deja de soñar despierto otra vez Ferrán. Si alguien fuera capaz de leer tu mente no volverías a mirarle a la cara de la vergüenza.
 
 Si tengo tiempo libre me gustaría aprender con Leandro. Ya hace varias lunas que me propuso enseñarme a usarla y se que siendo menos en la comparsa, hace falta estar preparado para algún... digamos susto.
 
 A la llegada ciertamente es un bajón grande a la moral. Que la nueva ciudad a la que llegamos sea tan cerrada... Pero... como de cerrada? Sus gentes salen, no? Intentarlo un par de noches no acaba con nadie. Hablar, comerciar y mas importante, comer con otros es un acto humano que pueden gozar todos. Pero si se rehúsan a compartir con nosotros, no hay mal que por bien no venga. El nuevo mundo espera y yo estoy ansioso por ver mas lugares. 
-## [[Downtime Meteoros 15D.M.|Invierno 15 DM.]]
+## [[Downtime 15D.M. Meteoros|Invierno 15 DM.]]
 Hace frio, y la voz de Juan Precio sea quien sea ese siempre decía lo mismo. **Que poco me gusta el frio**. Pero teniendo varios lugares que escoger hasta yo tengo dudas como los Meteoros. Dudas hasta que el pueblo aparece en la conversación. Aunque este abandonado es un buen lugar que escoger. Las paredes de un castillo abandonado solo conseguiría acabar con varios de nosotros a lo largo del invierno. La cueva podría acabar tapado por la nieve. Y la verdad que no tengo idea de como sería un templo de la antigua fe, pero suena a palacete, ergo, mismo problema que el castillo. 
 
 Un pueblo abandonado son materiales útiles con los que pasar el invierno. Y cerca de los pueblos por muy abandonado que este, pueden encontrarse alimentos y materiales básicos. Me pregunto si con suerte tendrían una forja. Ver tan cabizbaja a Samara me tiene apenado. Quizá un florete sencillo le sea un arma cómoda a la mano. Como me descubra su padre me mata. Pero un detalle con ella se puede tener. 
 
 Debido a la situación de aislamiento del grupo la pasaría tratando de aprender de Saludina y Melibea sobre medicina. Bueno, la medicina que ellas sepan. Ya he aprendido un poco de todos menos Malaquias y la vieja. Si quiera podré aprender algo de la vieja? Es igual. Una cosa después de la otra. Primero primeros auxilios, luego crear pociones de energía y por ultimo invocar estrellas. 
-## [[Downtime Meteoros 16D.M.|Primavera 16 DM.]]
+## [[Downtime 16D.M. Meteoros|Primavera 16 DM.]]
 ¿Es esto un sueño? Hace poco ya vimos el cambio tan repentino de condiciones y ahora no queda ni un alma en pena en el establecimiento. Pero... puedo hacer algo? Puedo buscar en la ciudad, pero no parece que me tengan mucho aprecio. Espera, puede que los hayan capturado dentro y por eso no haya marcas de combate?
 
 La verdad que solo se me ocurre entrar en la ciudad y tratar de encontrar a alguien. Parece que por mucho que quiera aprender a ser el mejor cocinero, juntar todas las comidas que encuentre en platos nuevos el destino me lo impide con este va y ven de sucesos. 
 
 Y la Ley. Si no me equivoco me atacaron con eso hace no mucho. Ley, Anima y Ficción. El anima siempre he sentido que era demasiado natural, pero eso puede ser debido a mis ojos. La Ley demasiado complicada pero impresionante lo que se puede lograr. Y la Ficción... intente entenderla cuando la vi mencionada en los libros de Luna pero sin duda no logre comprender ni un ápice de ella. Sin duda son fascinantes, pero a la vez da miedo pensar en el poder que te otorgan.
-## [[Downtime Meteoros 16D.M.|Verano 16 DM.]]
+## [[Downtime 16D.M. Meteoros|Verano 16 DM.]]
 Fuego, Ley. La tentación de lo que podría hacer con esos conocimientos. La vela encendida que se enfrenta al sol de mi naturaleza.
 
 Ahora mismo soy un Meteoro. Soy cabezota como mi madre, por lo que abandonar la búsqueda de mis compañeros de viaje **nunca** esta dentro de mis intenciones. Y soy un bala perdida como mi padre. Toca ser más loco con los métodos de búsqueda de los meteoros. Tengo una espada, una capa oscura para la noche y la experiencia de tres meses rondando las calles en la penumbra. Algún susto puedo darle a alguien, reteniéndolo con un filo al cuello mientras hago las preguntas. Pero no dañaré a nadie que no lo amerite. 
 
 Descarto casi de inmediato que estén trabajando para alguien. Deben hallarse en algún lugar retenidos, y todo indica a los que se parecen al duo que nos atacó. 
-## [[Downtime Meteoros 16D.M.| Otoño16 DM.]]
+## [[Downtime 16D.M. Meteoros| Otoño16 DM.]]
 No parece que vaya tener mucho éxito en entrar a Liceo con mis métodos actuales. La primera idea que se me viene es entrar oculto entre una  comanda de personas portadas como las que vi hace poco. Pero, **¿qué haría una vez dentro despojado de toda posesión?** Ese plan no tiene futuro si quiero salvar a mis compañeros de viaje. 
 
 Hace ya demasiadas lunas de la ultima vez que los vi y extraño más de lo que me gustaría confesar. La cocina va a tener que esperar... o espera. El Liceo de la Ley, no era eso lo que me querían enseñar. Quizá pueda **entrar como un estudiante y desde dentro buscar a los míos.** Al final ese pequeño deseo de hacerme con el fuego en mis manos puede que sea el camino hacia el sol y no una distracción. 
 
 En caso de ser tutelado o poder entrar en el Liceo para aprender Ley **sentiría brotar un poder que ya es mío pero que esperaba dormido a que lo llamaran.** [Poder 3 - 5PP]
-## [[Downtime Meteoros 16D.M.| Invierno16 DM.]]
+## [[Downtime 16D.M. Meteoros| Invierno16 DM.]]
 La ciudad esconde algo que cada vez veo más oscuro, y no son solo las gentes esclavizadas ni la cúpula de Ley. Aquí hay moro en la costa y gato suelto, y Magno irradia como la opción más adecuada , sensata y segura para atravesar estás tinieblas. 
 
 No sé si seré el mejor estudiante y de eso quiero avisarle a Magno. Pero sin duda soy el más entusiasta y dedicado que puede haber encontrado para enseñarle de casi cero... O cero, él decidirá. Pero he de ser rápido, presto y enfocado si quiero salvar a mis compañeros de travesia. 
 
 Debo entrar al Liceo, si quiero volver a verlos necesito, ansio y es menester que acceda. Espero encontrar de nuevo a mis acompañantes... Diría que hecho en falta más de lo que esperaba a Samara.
-## [[Downtime Meteoros 17D.M.| Primavera 17 DM.]]
+## [[Downtime 17D.M. Meteoros| Primavera 17 DM.]]
 Ya estoy dentro y posiblemente de la manera mas extravagante que pudiese haber ocurrido. Pero no debo olvidar mi cometido aquí dentro. Le he prometido a Magno ser su prospecto de aprendiz, pero mi corazón reside en la salvación de los míos. Aunque... solo acabo de entrar, con cero pistas de donde buscar, escasos contactos y gente en la que confiar y la ley del mas fuerte parece ser el pan de cada día hasta para ir al baño. Siquiera se el estatus necesario para acceder a los lugares donde tienen a los Meteoros? 
 
 **Toca jugar al juego del estudiante**, y llevo años aprendiendo como absorber conocimientos rápidamente en los fogones. Con la practica. La teoría esta bien pero hasta que no trate de hacer 30 o 40 veces un edicto que fui capaz de proyectar electricidad. Y van a ser otras 100 o 200 veces las necesarias para que me vean ascender poco a poco, pero eso el lo que lo hace divertido. Al principio unas chispas, luego un corrientazo y por ultimo un trueno capaz de penetrar muros. No se si seré capaz de aprender otros pero la idea de poder cocinar con fuego y crear el acero para mis ollas parece no suenan nada, pero que nada mal.
@@ -133,7 +133,7 @@ Ya estoy dentro y posiblemente de la manera mas extravagante que pudiese haber o
 Pero primero, las emergencias. Y **el malestar en el dormitorio es Ante Omnia.** Que puedo hacer con **Lieve**? Ha llegado con la intención de ser una solitaria ave en una jaula de oro? O hay algo más que no se atreva a contar? Quizá si le estiro de la lengua en su habitación pueda apaciguar las aguas enbravecidas que nos ciernen. Se que **Estara** será mas fácil de lidiar una vez que Lieve este en la misma pagina que el resto, o eso espero. Y me da la sensación que a Jován solo le hace falta un tiempo para soltarse y sentirse tan cómodo como el resto, o el que más. 
 
 Por ultimo... Que es de mi preciadísimo corcel de impecables dientes marfil, porte imponente y tupida melena Jordán? Si me lo tengo que traer a patadas, cabezazos y mordiscos así será.
-## [[Downtime Meteoros 17D.M.| Verano 17 DM.]]
+## [[Downtime 17D.M. Meteoros| Verano 17 DM.]]
 Con la llegada del verano es turno de revisar mi planes escritos al principio del año:
 
 1. Dormitorio
@@ -146,13 +146,13 @@ La inscripción de ley parece ser extremadamente interesante para Jovan (Revisar
 Debo de ser consciente de que el tiempo que emplee buscandolos es tiempo que no tengo para poder meter un pie mas adentro de estas instalaciones, las preguntas no me llevan a ningun lado. No debo olvidarlos pero debo concentrarme en el resto para poder llegar a ellos. (No los olvidaré, pero relego su recuerdo a estas notas por el momento.)
 4. Jordan
 Vease apartado *Mis estudios*
-## [[Downtime Meteoros 17D.M.| Otoño 17 DM.]]
+## [[Downtime 17D.M. Meteoros| Otoño 17 DM.]]
 He llegado. No esperaba que fuera a través de Jordán, pero **he llegado**. Y se bien como he de actuar ahora. Con **CALMA**. Debo hacerme uno más en el lugar... sin investigar, aun no. Primero a desencajarle la mandíbula a Lieve y que de verdad no sea capaz de articular palabras.
 
 Si tanto Jován como Lieve muestran tal entusiasmo por algo ha de ser meritorio. Además, hace bastante que no practico con la forja... Y los recien llegados son el último aliciente que necesitaba, si es que Lieve no fuese ya motivo imperioso de continuar. Y realmente soy el único idiota con una espada? Primera vez que me daba cuenta de manera activa. La espada era casi como una extension mia la cual daba por uniforme... Vamos a no olvidar lo aprendido con ella, de modo que la propuesta del Genio Cieloblanco es aceptada. Y es más, para hacerlo más interesante y con mayor peso, voy a proponerle retos y castigos al perdedor por parte del ganador. (Nada de intercambio de posesiones o del estilo, más bien tener que dar una vuelta al Liceo con un calcetin de sombrero)
 
 Ese reclutamiento... no pretendo ser participe de una guerra la cual enfrenta a un país y nombres que no conozco con la gente que está usando de mano gratuita a mi gente. Espero que no le moleste mucho a Estara, pero no quiero entrar en el juego de dos entidades superiores donde solo pierden sus súbditos.
-## [[Downtime Meteoros 17D.M.| Invierno 17 DM.]]
+## [[Downtime 17D.M. Meteoros| Invierno 17 DM.]]
 
 Quien mucho abarca poco aprieta, o eso decía mi padre al golpear los metales, pero relegarme a una sola materia es rendirme sin siquiera haberlo intentado. **DOS**, el numero mágico que voy a usar esta estación. **Dos** materias, **dos** tareas a realizar y **dos** mujeres que hay en mi grupo. 
 
@@ -161,7 +161,7 @@ Quien mucho abarca poco aprieta, o eso decía mi padre al golpear los metales, p
 - El segundo **dos** son mi promesa de entrenamiendo con Cieloblanco y conocer las intenciones de Estara. Cieloblanco sabe lo que hace y toda ayuda para salir luego del Liceo debo de aprovecharla. Que piense que me tomo todo como un juego es casi hasta ventajoso para enmascarar mis verdaderos motivos. Sin embargo Estara me tiene intrigado y su mascara me ha impedido ver mi más potencial aliada aquí dentro, no ha de volver a pasar o Gabriel se reiría de mi. 
 
 - Y el tercer **dos**... como huele Lieve en comparación con Estara?
-## [[Downtime Meteoros 18D.M.| Primavera 18]]
+## [[Downtime 18D.M. Meteoros| Primavera 18]]
 Recuerdo bien mi viaje hasta ahora, la primera parada fué en Mazorrial, de ahí nos dirigiamos a Ytavira pero tomamos un desvio. Visitamos Ciudad de Celo y atravesamos los Montes Ocaso para llegar a esta ciudad. La idea es sencilla, **volver por donde vinimos.** Ahora bien, como centellas hago yo que esto salga bien? Y le tenia yo miedo a como se llevaban Lieve y Estara a principios del año pasado. Seré capaz de hacerme siquiera con Jordan al salir? Puedo usarlo como escusa si somos silenciosos? 
 
 En caso de salir tambien debo de hacerme con provisiones para atravesar los Montes Ocaso y espero que la nieve haya desaparecido para cuando estemos llegando. Deberiamos tratar de forzar marcha hasta Ciudad de Celo y ya volver a plantear suministros y ruta con calma. Calma... 
@@ -171,7 +171,7 @@ Samara perdió los estribos cuando la encontré, va a volver a pasar. Si no qued
 Aish Estara, como necesitaría una mano con todo lo que se me viene en el viaje de vuelta. Cieloblanco espero encontrarme nuevamente contigo en el futuro. Y Jovan y Lieve sereis un lindo recuerdo de la carcel y paraiso.
 
 Vale, repasemos plan. Salir de aqui vivos, con Jordan si se puede, suministros y dirección Montes Ocaso... Creo que eso a sido la barrera.
-## [[Downtime Meteoros 18D.M.| Verano 18]]
+## [[Downtime 18D.M. Meteoros| Verano 18]]
 No tenía muchas ganas de leer por culpa de las clases pese a que su contenido si me podía interesar. **Ya he perdido la cuenta de las veces que la he leído**. Ella misma me insta en cierto sentido a arrojarla y olvidarla pero explica demasiadas cosas y abre otras cien preguntas sin respuesta. Parece que soy lo suficientemente parecido a mi "antiguo yo K", porque lo ha planteado de tal manera que parece un acertijo y un juego a su vez. Eso o en tan solo un año me ha conocido más que yo a mi mismo. Es irrelevante, sin duda me ha intrigado lo suficiente para quedármela y plantearme seguir sus instrucciones. Sin embargo su contenido voy a quedármelo para mí. 
 
 Primero Ley, ahora resulta que por azares de la vida también puedo usar Ficción. Aun no se como, pero Samara no miente al respecto. Por último Anima. Debo suponer que he de aprender antes de siquiera comenzar con la travesia al pueblo en concreto. Quien sabe, quizá alguien de Aguasrápidas o del Venidero me pueda enseñar. Esto me recuerda a las historias del cuentacuentos.

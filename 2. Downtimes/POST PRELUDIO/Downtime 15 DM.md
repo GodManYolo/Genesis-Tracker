@@ -175,7 +175,7 @@ Tras volver al bosque, escupes al suelo algo blanco, un nuevo agujero en tu boca
 **Por tu año de resistencia +1PP (TOTAL: 13)** 
 **Adicionalmente aumentas tu EST a 3 y consigues Rango II en Monta, Rango II en Sigilo, Rango II en Influencia, Rango III en Armas de Hombro y Rango IV en Soldadesca.** :LiCoins: El desgraciado de Noa se queda con 300 de tus shmackaroos, dejándote con 1559. 
 ###### **Ferrán** ( ManYolo ):    
-Ferrán camino hacia el límite de los mapas también. [[Downtime Meteoros 15D.M.]]⠀
+Ferrán camino hacia el límite de los mapas también. [[Downtime 15D.M. Meteoros]]⠀
 ###### **Gabriel** ( Giomalaga ):  
 *Al talentoso Gabriel, 
 Han llegado a mis oídos rumores de tu involucración en la política de Aguasprofundas, que parece sobrepasar tu afán sobre el conocimiento. Mientras que entiendo tus acciones, estas se distancian de las que deseo ver en nuevo talento, por lo que debo de rescindir nuestro acuerdo de evaluación una vez mi retorno se complete. 
