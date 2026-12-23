@@ -171,3 +171,4 @@ Samara perdió los estribos cuando la encontré, va a volver a pasar. Si no qued
 Aish Estara, como necesitaría una mano con todo lo que se me viene en el viaje de vuelta. Cieloblanco espero encontrarme nuevamente contigo en el futuro. Y Jovan y Lieve sereis un lindo recuerdo de la carcel y paraiso.
 
 Vale, repasemos plan. Salir de aqui vivos, con Jordan si se puede, suministros y dirección Montes Ocaso... Creo que eso a sido la barrera.
+## [[Downtime Meteoros 18D.M.| Verano 18]]
