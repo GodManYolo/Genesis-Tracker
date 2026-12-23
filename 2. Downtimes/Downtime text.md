@@ -168,6 +168,6 @@ En caso de salir tambien debo de hacerme con provisiones para atravesar los Mont
 
 Samara perdió los estribos cuando la encontré, va a volver a pasar. Si no queda de otra tendré que noquearla hasta las afueras de la ciudad pero después de eso tendré que encontrar una manera de hacerla volver a ser quien era.
 
-Aish Estara, como necesitaría una mano con todo lo que se me viene en el viaje de vuelta. 
+Aish Estara, como necesitaría una mano con todo lo que se me viene en el viaje de vuelta. Cieloblanco espero encontrarme nuevamente contigo en el futuro. Y Jovan y Lieve sereis un lindo recuerdo de la carcel y paraiso.
 
-Vale, repasemos plan. Salir de aqui vivos, con Jordan si se puede, suministros y dirección Montes Ocaso... Creo que esa es la señal.
+Vale, repasemos plan. Salir de aqui vivos, con Jordan si se puede, suministros y dirección Montes Ocaso... Creo que eso a sido la barrera.
