@@ -172,3 +172,4 @@ Aish Estara, como necesitaría una mano con todo lo que se me viene en el viaje 
 
 Vale, repasemos plan. Salir de aqui vivos, con Jordan si se puede, suministros y dirección Montes Ocaso... Creo que eso a sido la barrera.
 ## [[Downtime Meteoros 18D.M.| Verano 18]]
+No tenía muchas ganas de leer la carta pese a que su contenido si me podía interesar. Ya he perdido la cuenta de las veces que la he leído. Anima, se que soy capaz de verla con los ojos pero nunca me había interesado mas halla de su brillo característico en cada persona.
