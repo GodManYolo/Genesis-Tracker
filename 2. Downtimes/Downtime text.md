@@ -174,4 +174,7 @@ Vale, repasemos plan. Salir de aqui vivos, con Jordan si se puede, suministros y
 ## [[Downtime Meteoros 18D.M.| Verano 18]]
 No tenía muchas ganas de leer la carta pese a que su contenido si me podía interesar. Ya he perdido la cuenta de las veces que la he leído. Ella misma me insta en cierto sentido a arrojarla y olvidarla pero explica demasiadas cosas y abre otras cien preguntas sin respuesta. Parece que soy lo suficientemente parecido a mi "antiguo yo K", porque lo ha planteado de tal manera que parece un acertijo y un juego a su vez. O en tan solo un año me ha conocido más que yo a mi mismo? Es irrelevante, sin duda me ha intrigado lo suficiente para quedármela y plantearme seguir sus instrucciones.
 
-Primero Ley, ahora resulta que por azares de la vida también puedo usar Ficcion.Anima, se que soy capaz de verla con los ojos pero nunca me había interesado mas halla de su brillo característico en cada persona.
+Primero Ley, ahora resulta que por azares de la vida también puedo usar Ficción, aun no se como pero Samara no miente al respecto. Por último Anima. Debo suponer que he de aprender antes de siquiera comenzar con la travesia al pueblo en concreto. Quien sabe, quizá alguien de Aguasrápidas o del Venidero me pueda enseñar.
+
+Pero Samara... No se porqué me cuesta tanto hablar con ella. Debería proponerle venir conmigo a Aguasrapidas junto con los dos pequeños, aunque creo que ya se lo he comentado 
+
